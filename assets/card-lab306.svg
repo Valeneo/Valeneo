@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 130" width="320" height="130" role="img" aria-label="Val&#x27;s List">
-<defs><radialGradient id="r" cx="85%" cy="0%" r="90%"><stop offset="0" stop-color="#ff8a5c" stop-opacity=".30"/><stop offset="1" stop-color="#ff8a5c" stop-opacity="0"/></radialGradient></defs>
-<rect x="1" y="1" width="318" height="128" rx="12" fill="#101011" stroke="#ff8a5c" stroke-opacity=".35"/>
-<rect x="1" y="1" width="318" height="128" rx="12" fill="url(#r)"><animate attributeName="opacity" values=".35;1;.35" dur="5s" begin="2.4000000000000004s" repeatCount="indefinite"/></rect>
-<circle cx="24" cy="26" r="4" fill="#ff8a5c"><animate attributeName="opacity" values="1;.25;1" dur="3s" begin="1.7999999999999998s" repeatCount="indefinite"/></circle>
-<text x="38" y="31" font-family="Georgia,'Times New Roman',serif" font-size="21" fill="#f3ead6">Val&#x27;s List</text>
-<text x="20" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#a8a296">A 3D science lab campus</text><text x="20" y="87" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#a8a296">on Roblox</text>
-<text x="20" y="116" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#ff8a5c">lab306.valeneo.space →</text></svg>

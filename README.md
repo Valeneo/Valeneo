@@ -16,7 +16,6 @@ I make tools for scientists and students, and for anyone who is tired of file fo
 <p align="center"><a href="https://vectis.valeneo.space"><img src="assets/card-vectis.svg" width="330" alt=""></a><a href="https://anylase.valeneo.space"><img src="assets/card-anylase.svg" width="330" alt=""></a></p>
 <p align="center"><a href="https://editase.valeneo.space"><img src="assets/card-editase.svg" width="330" alt=""></a><a href="https://convertase.valeneo.space"><img src="assets/card-convertase.svg" width="330" alt=""></a></p>
 <p align="center"><a href="https://handbook.valeneo.space"><img src="assets/card-handbook.svg" width="330" alt=""></a><a href="https://repository.valeneo.space"><img src="assets/card-repository.svg" width="330" alt=""></a></p>
-<p align="center"><a href="https://lab306.valeneo.space"><img src="assets/card-lab306.svg" width="330" alt=""></a></p>
 
 <p align="center"><img src="assets/divider.svg" width="830" alt=""></p>
 
@@ -30,7 +29,6 @@ I make tools for scientists and students, and for anyone who is tired of file fo
         ├── editase ─────────── pdf · image · file tools
         ├── convertase ──────── file conversion
         ├── handbook ────────── reviewed reference + lectures
-        ├── lab306 ──────────── 3D science lab campus
         └── packages ────────── signed apt + rpm repository
 ```
 
