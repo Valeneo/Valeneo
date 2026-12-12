@@ -9,7 +9,7 @@
 
 <p align="center"><img src="assets/divider.svg" width="830" alt=""></p>
 
-I'm **Dhairya Katala** (Valeneo): a microbiologist who builds software, and CTO at [Systems &amp; Sage](https://systemsandsage.com).
+I'm **Dhairya Katala** (Valeneo): a microbiologist who builds software.
 I make tools for scientists and students, and for anyone who is tired of file formats.
 Everything below lives in one ecosystem with one account.
 
