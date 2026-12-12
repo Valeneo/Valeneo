@@ -8,6 +8,8 @@
 
 <p align="center"><img src="assets/divider.svg" width="830" alt=""></p>
 
+<p align="center"><img src="assets/typing.svg" width="830" alt="building tools for scientists and students"></p>
+
 I'm **Dhairya Katala** (Valeneo): a microbiologist who builds software.
 I make tools for scientists and students, and for anyone who is tired of file formats.
 
@@ -18,6 +20,8 @@ I make tools for scientists and students, and for anyone who is tired of file fo
 <p align="center"><a href="https://handbook.valeneo.space"><img src="assets/card-handbook.svg" width="330" alt=""></a><a href="https://repository.valeneo.space"><img src="assets/card-repository.svg" width="330" alt=""></a></p>
 
 <p align="center"><img src="assets/divider.svg" width="830" alt=""></p>
+
+<p align="center"><img src="assets/ascii.svg" width="560" alt="VALENEO"></p>
 
 ## How it fits together
 
