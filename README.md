@@ -15,8 +15,10 @@ Everything below lives in one ecosystem with one account.
 
 ## The ecosystem
 
-<p align="center"><a href="https://ecosystem.valeneo.space"><img src="assets/card-ecosystem.svg" width="200" alt=""></a><a href="https://vectis.valeneo.space"><img src="assets/card-vectis.svg" width="200" alt=""></a><a href="https://anylase.valeneo.space"><img src="assets/card-anylase.svg" width="200" alt=""></a><a href="https://editase.valeneo.space"><img src="assets/card-editase.svg" width="200" alt=""></a></p>
-<p align="center"><a href="https://convertase.valeneo.space"><img src="assets/card-convertase.svg" width="200" alt=""></a><a href="https://handbook.valeneo.space"><img src="assets/card-handbook.svg" width="200" alt=""></a><a href="https://list.valeneo.space"><img src="assets/card-list.svg" width="200" alt=""></a><a href="https://repository.valeneo.space"><img src="assets/card-repository.svg" width="200" alt=""></a></p>
+<p align="center"><a href="https://ecosystem.valeneo.space"><img src="assets/card-ecosystem.svg" width="330" alt=""></a><a href="https://vectis.valeneo.space"><img src="assets/card-vectis.svg" width="330" alt=""></a></p>
+<p align="center"><a href="https://anylase.valeneo.space"><img src="assets/card-anylase.svg" width="330" alt=""></a><a href="https://editase.valeneo.space"><img src="assets/card-editase.svg" width="330" alt=""></a></p>
+<p align="center"><a href="https://convertase.valeneo.space"><img src="assets/card-convertase.svg" width="330" alt=""></a><a href="https://handbook.valeneo.space"><img src="assets/card-handbook.svg" width="330" alt=""></a></p>
+<p align="center"><a href="https://list.valeneo.space"><img src="assets/card-list.svg" width="330" alt=""></a><a href="https://repository.valeneo.space"><img src="assets/card-repository.svg" width="330" alt=""></a></p>
 
 <p align="center">
   <sub>also: <a href="https://lims.valeneo.space">LIMS</a> for lab teams · <a href="https://lab306.valeneo.space">Lab 306</a>, a 3D science lab campus · <a href="https://ecosystem.valeneo.space">everything else</a></sub>
