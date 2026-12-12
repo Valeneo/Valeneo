@@ -1,35 +1,51 @@
-<h1 align="center">Valeneo</h1>
+<p align="center"><img src="assets/header.svg" alt="Valeneo: life sciences, software and systems" width="830"></p>
 
 <p align="center">
-  Life sciences, software and systems.<br>
-  Microbiology and bioinformatics by training, tools for the desktop by habit.
+  <a href="https://valeneo.space"><img alt="valeneo.space" src="https://img.shields.io/badge/valeneo.space-0b0b0c?style=for-the-badge&labelColor=0b0b0c&color=d6b25e"></a>
+  <a href="https://ecosystem.valeneo.space"><img alt="ecosystem" src="https://img.shields.io/badge/ecosystem-0b0b0c?style=for-the-badge&labelColor=0b0b0c&color=d6b25e"></a>
+  <a href="https://repository.valeneo.space"><img alt="packages" src="https://img.shields.io/badge/packages-0b0b0c?style=for-the-badge&labelColor=0b0b0c&color=d6b25e"></a>
+  <a href="https://github.com/Valeneo?tab=repositories"><img alt="repositories" src="https://img.shields.io/badge/repositories-0b0b0c?style=for-the-badge&labelColor=0b0b0c&color=d6b25e"></a>
 </p>
+
+<p align="center"><img src="assets/divider.svg" width="830" alt=""></p>
+
+I'm **Dhairya Katala** (Valeneo): a microbiologist who builds software, and CTO at [Systems &amp; Sage](https://systemsandsage.com).
+I make tools for scientists and students, and for anyone who is tired of file formats.
+Everything below lives in one ecosystem with one account.
+
+## The ecosystem
+
+<p align="center"><a href="https://ecosystem.valeneo.space"><img src="assets/card-ecosystem.svg" width="200" alt=""></a><a href="https://vectis.valeneo.space"><img src="assets/card-vectis.svg" width="200" alt=""></a><a href="https://anylase.valeneo.space"><img src="assets/card-anylase.svg" width="200" alt=""></a><a href="https://editase.valeneo.space"><img src="assets/card-editase.svg" width="200" alt=""></a></p>
+<p align="center"><a href="https://convertase.valeneo.space"><img src="assets/card-convertase.svg" width="200" alt=""></a><a href="https://handbook.valeneo.space"><img src="assets/card-handbook.svg" width="200" alt=""></a><a href="https://list.valeneo.space"><img src="assets/card-list.svg" width="200" alt=""></a><a href="https://repository.valeneo.space"><img src="assets/card-repository.svg" width="200" alt=""></a></p>
 
 <p align="center">
-  <a href="https://valeneo.space"><img alt="valeneo.space" src="https://img.shields.io/badge/site-valeneo.space-0b0b0c?style=flat-square"></a>
-  <a href="https://repository.valeneo.space"><img alt="apt repository" src="https://img.shields.io/badge/apt-repository.valeneo.space-0b0b0c?style=flat-square"></a>
+  <sub>also: <a href="https://lims.valeneo.space">LIMS</a> for lab teams · <a href="https://lab306.valeneo.space">Lab 306</a>, a 3D science lab campus · <a href="https://ecosystem.valeneo.space">everything else</a></sub>
 </p>
 
-## What I build
+<p align="center"><img src="assets/divider.svg" width="830" alt=""></p>
 
-| Project | What it is |
-| --- | --- |
-| **[Aurora Plugin](https://github.com/Valeneo/aurora-plugin)** | A dark, minimal video player with a self-sorting, Netflix-style library, running on the VLC engine. Linux first, Windows and macOS in progress. |
-| **[releases](https://github.com/Valeneo/releases)** | A signed apt and rpm package repository for my software. Binaries live on GitHub Releases; the repository only indexes them. |
-| **[Presentation-ML](https://github.com/Valeneo/Presentation-ML)** | A small, laptop-sized recreation of published HIV drug-resistance machine-learning studies, on public data. |
+## How it fits together
 
-## Install Aurora on Debian or Ubuntu
-
-```sh
-sudo install -d /etc/apt/keyrings
-curl -fsSL https://repository.valeneo.space/valeneo.gpg | sudo tee /etc/apt/keyrings/valeneo.gpg >/dev/null
-echo "deb [signed-by=/etc/apt/keyrings/valeneo.gpg] https://repository.valeneo.space stable main" | sudo tee /etc/apt/sources.list.d/valeneo.list
-sudo apt update && sudo apt install aurora-plugin
+```text
+  valeneo.space ─────────────── portfolio · research · cv
+        │
+        └── ecosystem ───────── one account, every tool
+              ├── vectis ─────── pipelines + R plots, no code
+              ├── anylase ────── life-science instruments in the browser
+              ├── editase ────── pdf · image · file tools
+              ├── convertase ─── file conversion
+              ├── handbook ───── reviewed reference + lectures
+              ├── list ───────── curated resources
+              ├── lims ───────── lab information management
+              └── packages ───── signed apt + rpm repository
 ```
 
-## Find me
+<p align="center"><img src="assets/divider.svg" width="830" alt=""></p>
 
-- Portfolio, research and CV: **[valeneo.space](https://valeneo.space)**
-- Packages and downloads: **[repository.valeneo.space](https://repository.valeneo.space)**
+## Say hello
 
-<sub>Repositories on this account that are forks of other people's work (desktop shells, dotfiles, utilities) are kept for my own setup and are credited to their authors.</sub>
+- Site, research and CV: **[valeneo.space](https://valeneo.space)**
+- Tools: **[ecosystem.valeneo.space](https://ecosystem.valeneo.space)**
+- The source for most of these is private. What is open lives in [my repositories](https://github.com/Valeneo?tab=repositories).
+
+<sub>Forks on this account are other people's projects (desktop shells, dotfiles, utilities), kept for my own setup and credited to their authors.</sub>
